@@ -16,7 +16,7 @@ declare global {
 }
 
 const APP_ID = "1067923395654681";
-const CONFIG_ID = "1736938251384302";
+const CONFIG_ID = "1154005127249316";
 
 export default function ConnectWhatsAppPage() {
   const [status, setStatus] = useState("Loading Facebook SDK...");
@@ -72,6 +72,7 @@ export default function ConnectWhatsAppPage() {
           setup: {},
           featureType: "whatsapp_business_app_onboarding",
           sessionInfoVersion: "3",
+          version: "v4",
         },
       },
     );
